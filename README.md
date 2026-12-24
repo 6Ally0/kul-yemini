@@ -2,9 +2,10 @@
 
 Tarayıcıda oynanan 2D aksiyon roguelite. Kurulum yok, bağlantıyı aç ve oyna.
 
-### ▶ [Oyunu aç](https://6ally0.github.io/kul-yemini/)
-
-[![Açılış ekranı](ekran/kapak.jpg)](https://6ally0.github.io/kul-yemini/)
+| ▶ [Oyunu aç](https://6ally0.github.io/kul-yemini/) | ▶ [Final boss demosunu aç](https://6ally0.github.io/kul-yemini/demo.html) |
+|---|---|
+| [![Açılış ekranı](ekran/kapak.jpg)](https://6ally0.github.io/kul-yemini/) | [![Malakor dövüşü](ekran/demo.jpg)](https://6ally0.github.io/kul-yemini/demo.html) |
+| Tam oyun, köyden başlar. | Uzun yolu atlar: seviyesi, eşyaları ve rünleri hazır Şövalye ile doğrudan son efendi Malakor'un karşısına çıkarsın. Yaklaşık iki dakika sürer. |
 
 ## Proje hakkında
 
@@ -14,8 +15,8 @@ Oyun motoru ya da hazır oyun kütüphanesi kullanılmadı. Çizim, çarpışma,
 
 ## Nasıl açılır
 
-- **Bağlantıdan:** https://6ally0.github.io/kul-yemini/ adresi oyunu doğrudan tarayıcıda açar.
-- **Bilgisayardan:** *Code → Download ZIP* ile indir, klasöre çıkar, `index.html` dosyasına çift tıkla.
+- **Bağlantıdan:** https://6ally0.github.io/kul-yemini/ adresi oyunu, https://6ally0.github.io/kul-yemini/demo.html adresi demoyu doğrudan tarayıcıda açar.
+- **Bilgisayardan:** *Code → Download ZIP* ile indir, klasöre çıkar, `index.html` (tam oyun) ya da `demo.html` (demo) dosyasına çift tıkla.
 
 Chrome ve Edge ile denendi. Klavye ve fare ya da gamepad gerekir, telefonda oynanmaz.
 
@@ -50,7 +51,7 @@ Chrome ve Edge ile denendi. Klavye ve fare ya da gamepad gerekir, telefonda oyna
 
 | Teknoloji | Ne için |
 |---|---|
-| TypeScript | Oyunun bütün kodu: 72 dosya, yaklaşık 30 bin satır |
+| TypeScript | Oyunun bütün kodu: 73 dosya, yaklaşık 30 bin satır |
 | HTML5 Canvas 2D | Karakterler, harita, ışık, efektler ve arayüz |
 | Web Audio API | Ses efektleri |
 | Gamepad API | Oyun kolu desteği |
@@ -64,7 +65,8 @@ Bu depo oyunun derlenmiş, oynanabilir hâlidir.
 
 | Dosya | İçinde ne var |
 |---|---|
-| `index.html` | Oyunun açıldığı sayfa ve yükleme ekranı |
+| `index.html` | Tam oyunun açıldığı sayfa ve yükleme ekranı |
+| `demo.html` | Final boss demosunun açıldığı sayfa |
 | `oyun/` | Derlenmiş oyun kodu (`oyun.js`), görseller ve ses efektleri (`veri-*.js`), müzikler (`muzik/`) |
 | `ekran/` | Bu sayfadaki ekran görüntüleri |
 | `README.md` | Bu tanıtım yazısı |

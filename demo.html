@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kül Yemini: Final Boss Demosu</title>
+    <meta name="description" content="Kül Yemini final boss demosu: donanımı hazır Şövalye ile doğrudan Malakor dövüşü." />
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAZ5JREFUSImdlT96gkAQxd8SbxA+UljZcgGszQ1MQ+UBaEOX2lSm5QBUVrlBrOUCtNbyeYVICvNg9g+y+Cpk3febmR1mFQCct+sWAOKiQlOmMBVt9qizBOFygcvxZK0P6eXjWwU0B4A6SxBt9t4GUuFyYT2ft+s2MP/ogjRlirio7poHq11nLLO0AEMQKi4qDUZzABqEUiyRq75DZwKgC4BnE6x2uB5yy2NG8yFIl+p/lFRT9qAaQAjbPC6qG+ByPFnmjN40NoFN2UPk3ttaegMQ4mtuggjps+vLOnNtelSu87IAPtFfD7m2ziwAWN33cAYmhOZ1lmjvnN/BmPEUeWcwxVh25OCoMA3Ncsjf10OuDURCgIln4NO25jd1dxb5lEVGLyGUs00JuRxPCJE7oyd87H7oAPLzlpvY1+xz+Z5R11mCuKisFgUA9TyftzSmgtUOzeebtsm8D6QpD1RO2A7w+/Peyo0cu2aUQ3KNdAnqAKyxy1x2xZR7I9rsMfNtPZoPQVxqylRv07HS0NQ0v3fFBkopNRqKA+Kjp9cv9QdbEAQ2h9R8SwAAAABJRU5ErkJggg==" />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body,
+      #app {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #090d14;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      #game-canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        cursor: pointer;
+        image-rendering: pixelated;
+        image-rendering: crisp-edges;
+      }
+      #indir {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        background: #0a070c;
+        color: #e6dcc6;
+        font: 15px 'Segoe UI', system-ui, sans-serif;
+      }
+      #indir b { font: 700 44px Georgia, serif; color: #ffcf6b; }
+      #indir i { display: block; width: min(360px, 80vw); height: 8px; background: #2a1f24; }
+      #indir u { display: block; width: 0; height: 100%; background: #ff8a65; transition: width 0.2s; }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+    </div>
+    <div id="indir"><b>Kül Yemini</b><i><u></u></i><span>İndiriliyor</span></div>
+    <script>
+      window.KUL_DEMO = true;
+      (function () {
+        var parca = ["veri-01.js","veri-02.js","veri-03.js","veri-04.js","veri-05.js","veri-06.js","veri-07.js","veri-08.js","veri-09.js","veri-10.js","veri-11.js"];
+        var kutu = document.getElementById('indir');
+        var cubuk = kutu.querySelector('u');
+        var yazi = kutu.querySelector('span');
+        var biten = 0;
+        function ekle(dosya, tamam, deneme) {
+          var s = document.createElement('script');
+          s.src = 'oyun/' + dosya + '?v=bb3ef436' + (deneme ? '-' + deneme : '');
+          s.onload = tamam;
+          s.onerror = function () {
+            s.remove();
+            if (deneme >= 4) {
+              yazi.textContent = 'İndirilemedi. İnternet bağlantını kontrol edip sayfayı yenile.';
+              return;
+            }
+            setTimeout(function () { ekle(dosya, tamam, deneme + 1); }, 700 * (deneme + 1));
+          };
+          document.body.appendChild(s);
+        }
+        parca.forEach(function (p) {
+          ekle(p, function () {
+            biten++;
+            cubuk.style.width = (100 * biten) / parca.length + '%';
+            if (biten === parca.length) ekle('oyun.js', function () { kutu.remove(); }, 0);
+          }, 0);
+        });
+      })();
+    </script>
+  </body>
+</html>
