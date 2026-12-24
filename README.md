@@ -4,7 +4,7 @@ Tarayıcıda oynanan 2D aksiyon roguelite. Kurulum yok, bağlantıyı aç ve oyn
 
 ### ▶ [Oyunu aç](https://6ally0.github.io/kul-yemini/)
 
-[![Açılış ekranı](kapak.jpg)](https://6ally0.github.io/kul-yemini/)
+[![Açılış ekranı](ekran/kapak.jpg)](https://6ally0.github.io/kul-yemini/)
 
 ## Proje hakkında
 
@@ -43,8 +43,8 @@ Chrome ve Edge ile denendi. Klavye ve fare ya da gamepad gerekir, telefonda oyna
 
 | | |
 |---|---|
-| ![Zümrüt Orman](ekran-orman.jpg) | ![Fısıldayan Mağara](ekran-magara.jpg) |
-| ![Kemik Kalesi](ekran-kale.jpg) | ![Kırık Geçit](ekran-gecit.jpg) |
+| ![Zümrüt Orman](ekran/orman.jpg) | ![Fısıldayan Mağara](ekran/magara.jpg) |
+| ![Kemik Kalesi](ekran/kale.jpg) | ![Kırık Geçit](ekran/gecit.jpg) |
 
 ## Kullanılan teknolojiler
 
@@ -65,9 +65,8 @@ Bu depo oyunun derlenmiş, oynanabilir hâlidir.
 | Dosya | İçinde ne var |
 |---|---|
 | `index.html` | Oyunun açıldığı sayfa ve yükleme ekranı |
-| `oyun.js` | Oyunun derlenmiş kodu |
-| `veri-*.js` | Görseller ve ses efektleri |
-| `muzik-*.ogg` | Müzikler |
+| `oyun/` | Derlenmiş oyun kodu (`oyun.js`), görseller ve ses efektleri (`veri-*.js`), müzikler (`muzik/`) |
+| `ekran/` | Bu sayfadaki ekran görüntüleri |
 | `README.md` | Bu tanıtım yazısı |
 | `CREDITS.md` | Görsel ve seslerin yapımcıları ile lisansları |
 
