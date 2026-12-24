@@ -6,6 +6,12 @@ Tarayıcıda oynanan 2D aksiyon roguelite. Kurulum yok, bağlantıyı aç ve oyn
 
 [![Açılış ekranı](kapak.jpg)](https://6ally0.github.io/kul-yemini/)
 
+## Proje hakkında
+
+Vadiyi ayakta tutan mühür kırılmış, onu koruması gereken komutan Malakor kırıkları kendine taç yapmıştır. Oyuncu beş kahramandan biriyle yola çıkar ve üç bölgeden geçip Malakor'a ulaşmaya çalışır. Ölünce yolculuk baştan başlar, ama köyde yapılan geliştirmeler kalır. Bir tam koşu yaklaşık yarım saat sürecek şekilde tasarlandı.
+
+Oyun motoru ya da hazır oyun kütüphanesi kullanılmadı. Çizim, çarpışma, düşman davranışı, ışık, ses ve arayüz doğrudan tarayıcının kendi özellikleriyle kodlandı.
+
 ## Nasıl açılır
 
 - **Bağlantıdan:** https://6ally0.github.io/kul-yemini/ adresi oyunu doğrudan tarayıcıda açar.
@@ -40,11 +46,30 @@ Chrome ve Edge ile denendi. Klavye ve fare ya da gamepad gerekir, telefonda oyna
 | ![Zümrüt Orman](ekran-orman.jpg) | ![Fısıldayan Mağara](ekran-magara.jpg) |
 | ![Kemik Kalesi](ekran-kale.jpg) | ![Kırık Geçit](ekran-gecit.jpg) |
 
-## Teknik
+## Kullanılan teknolojiler
 
-TypeScript ve HTML5 Canvas 2D ile yazıldı; oyun motoru ya da hazır oyun kütüphanesi kullanılmadı. Zemin, ışık haritası ve gölgeler oyun açılırken kodla çizilir. Oyun kaydı tarayıcıda tutulur, hiçbir yere veri gönderilmez.
+| Teknoloji | Ne için |
+|---|---|
+| TypeScript | Oyunun bütün kodu: 72 dosya, yaklaşık 30 bin satır |
+| HTML5 Canvas 2D | Karakterler, harita, ışık, efektler ve arayüz |
+| Web Audio API | Ses efektleri |
+| Gamepad API | Oyun kolu desteği |
+| localStorage | Oyun kaydı; tarayıcıda durur, hiçbir yere gönderilmez |
+| Vite | Geliştirme sunucusu ve derleme |
+| GitHub Pages | Oyunun yayınlandığı yer |
 
-Bu depo oyunun derlenmiş, oynanabilir hâlidir: `oyun.js` oyunun kendisi, `veri-*.js` görseller ve ses efektleri, `muzik-*.ogg` müzikler.
+## Depodaki dosyalar
+
+Bu depo oyunun derlenmiş, oynanabilir hâlidir.
+
+| Dosya | İçinde ne var |
+|---|---|
+| `index.html` | Oyunun açıldığı sayfa ve yükleme ekranı |
+| `oyun.js` | Oyunun derlenmiş kodu |
+| `veri-*.js` | Görseller ve ses efektleri |
+| `muzik-*.ogg` | Müzikler |
+| `README.md` | Bu tanıtım yazısı |
+| `CREDITS.md` | Görsel ve seslerin yapımcıları ile lisansları |
 
 ## Kaynaklar
 
