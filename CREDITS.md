@@ -5,11 +5,11 @@
 | `public/assets/run/cast` (kahramanlar, düşmanlar, efendiler, mermiler) | LuizMelo ve Ansimuz paketleri, Barbar için Helianthus Games; aşağıda tek tek | CC0, Barbar hariç (aşağıda) | Paket sayfaları ve paketlerin içindeki lisans dosyaları |
 | `public/assets/run/plat` (geçit bölümleri) | Ansimuz, Pixel Frog ve 0x72, aşağıda | CC0 | Paket sayfaları ve lisans dosyaları |
 | `public/assets/run/dungeon` | [16x16 DungeonTileset II](https://0x72.itch.io/dungeontileset-ii) — 0x72 | CC0 | Paket sayfası |
-| `public/assets/run/fx`, `runes`; `public/assets/ninja` | [Ninja Adventure](https://pixel-boy.itch.io/ninja-adventure-asset-pack) — Pixel-Boy ve AAA | CC0 | Paket içindeki LICENSE.txt |
+| `public/assets/run/fx`, `runes` | [Ninja Adventure](https://pixel-boy.itch.io/ninja-adventure-asset-pack) — Pixel-Boy ve AAA | CC0 | `run/fx/LICENSE-ninja-adventure.txt` |
 | `public/assets/v2` | [Dungeon Crawl Stone Soup tiles](https://opengameart.org/content/dungeon-crawl-32x32-tiles) | CC0 | Klasördeki LICENSE.txt ve README.txt |
 | `public/assets/v3` | [Pixel Crawler](https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites) — Anokolisa | Oyunda serbest (ticari dahil); paket olarak satılamaz | Klasördeki Terms.txt. Oyunda köy evleri, köylüler, ağaçlar, örs ve kamp ateşi |
-| `public/assets/v4` | [Tiny RPG Character Asset Pack](https://zerie.itch.io/tiny-rpg-character-asset-pack) v1.03b, ücretsiz sürüm — Zerie | Oyunda serbest (ticari dahil); yeniden dağıtılamaz | 49 dosyanın 49'u resmî ücretsiz sürümlerle aynı |
-| `public/assets/v5` | [Mystic Woods](https://game-endeavor.itch.io/mystic-woods) 2.2, ücretsiz sürüm — Game Endeavor | **Yalnız ticari olmayan proje**; yeniden dağıtılamaz | 33 dosyanın 33'ü resmî ücretsiz sürümle aynı. Oyunda yalnız toz parçacığı (`dust_particles_01.png`) |
+| `public/assets/v4` | [Tiny RPG Character Asset Pack](https://zerie.itch.io/tiny-rpg-character-asset-pack) v1.03b, ücretsiz sürüm — Zerie | Oyunda serbest (ticari dahil); yeniden dağıtılamaz | 49 dosyanın 49'u resmî ücretsiz sürümlerle aynıydı. Oyunda yalnız ok (`Arrow01`) |
+| `public/assets/v5` | [Mystic Woods](https://game-endeavor.itch.io/mystic-woods) 2.2, ücretsiz sürüm — Game Endeavor | **Yalnız ticari olmayan proje**; yeniden dağıtılamaz | 33 dosyanın 33'ü resmî ücretsiz sürümle aynıydı. Oyunda yalnız toz parçacığı (`dust_particles_01.png`) |
 
 
 ## Kahramanlar, düşmanlar ve geçit bölümleri

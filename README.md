@@ -2,11 +2,13 @@
 
 Tarayıcıda oynanan 2D aksiyon roguelite. Kurulum yok, bağlantıyı aç ve oyna.
 
-![Açılış ekranı](kapak.jpg)
+### ▶ [Oyunu aç](https://6ally0.github.io/kul-yemini/)
+
+[![Açılış ekranı](kapak.jpg)](https://6ally0.github.io/kul-yemini/)
 
 ## Nasıl açılır
 
-- **Bağlantıdan:** Bu deponun GitHub Pages adresi oyunu doğrudan açar (sayfanın sağındaki *Deployments* bölümünde).
+- **Bağlantıdan:** https://6ally0.github.io/kul-yemini/ adresi oyunu doğrudan tarayıcıda açar.
 - **Bilgisayardan:** *Code → Download ZIP* ile indir, klasöre çıkar, `index.html` dosyasına çift tıkla.
 
 Chrome ve Edge ile denendi. Klavye ve fare ya da gamepad gerekir, telefonda oynanmaz.
