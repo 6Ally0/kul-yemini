@@ -35,12 +35,18 @@ Chrome ve Edge ile denendi. Klavye ve fare ya da gamepad gerekir, telefonda oyna
 ## Oyunda neler var
 
 - **Beş kahraman:** Şövalye, Korucu, Barbar, Suikastçı ve Büyücü. Her birinin silahı, kombosu ve üç yeteneği farklı.
+- **İkinci silahlar:** Bir efendiyi yendiğin kahramanın ikinci silahı açılır. Köydeki askıdan seçilir ve dövüş biçimini değiştirir: Şövalye'nin Yemin Çekici kombonun üçüncü vuruşunda yeri sarsar.
 - **Üç bölge:** Zümrüt Orman, Fısıldayan Mağara, Kemik Kalesi. Bölge başına sekiz oda ve üç aşamalı bir efendi.
 - **Her koşu başka:** Oda yolu, ödüller ve düşmanlar her seferinde değişir. Kapının üstündeki simge bir sonraki ödülü gösterir.
-- **33 düşman türü:** Her birinin animasyonu, sesi ve saldırısı ayrı.
+- **33 düşman türü:** Her birinin animasyonu, sesi ve saldırısı ayrı. Mağaradan itibaren seçkin düşmanlar Zırhlı, Hızlı, Patlayan ya da Can Emen olur.
+- **Arena nesneleri:** Kor varili patlayıp çevresini yakar, ayaz kristali dondurur, küp bir düşman mermisini keser.
+- **Gizli Mahzen:** Her bölgede çatlak bir duvar saklıdır. Yıkınca bir hazine ve Lanetli Sandık çıkar; sandığın ödülü büyüktür, laneti üç dövüş sürer.
 - **Rün sistemi:** 6 rün, bunların birleşiminden doğan 15 rün sözü ve 10 usta rünü.
+- **Karanlık Pazarlık:** Kadim Sunak'ta koşu bitene kadar süren bir güç alır, karşılığında bir bedel ödersin.
+- **Dükkân örsü:** Rünü yükseltir, eritir ya da eşyana yeni bir yuva açar. Her dükkânda tek iş görür.
 - **Kırık Geçit:** Koşunun iki yerinde oyun yandan görünümlü platform bölümüne döner.
 - **Köy:** Ölünce kaybolmayan Kül ile kalıcı güçlenir, yeni kahramanlar açarsın.
+- **Yemin I–V:** İlk zaferden sonra beş zorluk basamağı sırayla açılır. Düşmanlar güçlenir, kazandığın Kül artar.
 
 | | |
 |---|---|
@@ -51,7 +57,7 @@ Chrome ve Edge ile denendi. Klavye ve fare ya da gamepad gerekir, telefonda oyna
 
 | Teknoloji | Ne için |
 |---|---|
-| TypeScript | Oyunun bütün kodu: 73 dosya, yaklaşık 30 bin satır |
+| TypeScript | Oyunun bütün kodu: 75 dosya, yaklaşık 34 bin satır |
 | HTML5 Canvas 2D | Karakterler, harita, ışık, efektler ve arayüz |
 | Web Audio API | Ses efektleri |
 | Gamepad API | Oyun kolu desteği |
